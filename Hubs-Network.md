@@ -4,56 +4,62 @@ Lets make the assumption that the 3D 'metaverse' will grow out of a similar set 
 
 The web was the first successful globally distributed, decentralized multimedia networked document platform. The key ingredients that caused the emergence of the network was the embedding of several new technologies atop the Internet stack:
 
-- The specification for uniquely identifying and querying resources on the network (URLs)
-- The HTML document format which, crucially, included uni-directional linking
-- The HTTP protocol which allowed the resolution + retrieval of HTML documents given a URL and an Internet connection
-- The availability of free-to-distribute, easy-to-run web servers
-- The availability of free and capable web browser clients for displaying graphical multimedia documents
+- Uniquely identifying and querying resources on the network (URLs)
+- HTML which, crucially, included uni-directional linking
+- HTTP which allowed the resolution + retrieval of HTML documents given a URL and an Internet connection
+- Free-to-distribute, easy-to-run web servers
+- Free web browser clients for displaying graphical multimedia documents
 - Neutral, profit-agnostic governance and actors shepherding its development
 
 ### What the web did not do
 
 The web lacked several things that, at the time, one could have imagined were necessary:
 
-- Bi-directional linking, to ensure that those who are linked to can see who cites them
-- Unified identity between sites, to ensure that as you 'surf' the web you maintain a consistent identity
-- Transactions and commerce, to enable the 'buy-in' of commercial enterprises
+- Bi-directional linking
+- Unified user identity between sites
+- Transactions and commerce
 - Dynamic, programmable documents
 
-Three decades later, only programmable documents has become part of the web itself. The remainder to whatever degree they exist today have not been necessary for the success of the web as a platform.
+Three decades later, only programmable documents has become part of the web itself. The to whatever degree these others exist today they were not necessary for the initial takeoff of the web.
 
 ### What this tells us about the metaverse
 
-The web was a small set of protocols and software that were designed to cause emergent behavior when embedded into the Internet.
+The web was a small set of protocols and software intended to cause emergent behavior when embedded into the Internet.
 
-Similarly, the metaverse is likely to emerge when a **small set of protocols and software are infused with the web and Internet.** 
+Similarly, the metaverse will emerge from **a small set of protocols and software are designed toward emergent behavior when embedded in the web and Internet.** 
 
-Trying to build a metaverse system today within something other than the web is similar to trying to build such a system within something other than the Internet. *Everyone is building metaverses on the _communications_ network of the Internet, but few are building it on the _content_ network of the web.* The metaverse that succeeds will leverage the existence of *both* prior global, decentralized networks: the Internet *and* the web.
+Building a metaverse system today within something other than the web is similar to trying to build such a system within something other than the Internet. *Everyone is building metaverses on the _communications_ network of the Internet, but few are building them on the _content_ network of the web.* The metaverse will leverage *both* prior global, decentralized networks: the Internet *and* the web.
 
-The document systems that pre-dated the web that ignored or missed the Internet **failed**, and as such the 3D world systems that ignore the web will similarly fail for the same reasons those predecessors did. The reason can be stated summarily:
+The document systems that pre-dated the web ignored or missed the Internet and failed. The 3D world systems that ignore the web will fail for similar reasons. The reason can be stated summarily:
 
-*The collective endowment of a super-network (for the web, the Internet, and for the 3D metaverse, the web) will always vastly exceed, through network effects and growth, anything that can be created without it.*
+*The collective endowment of an exponentially growing super-network will always vastly exceed anything that can be created without it.*
 
-The collective endowment of the Internet was accessibility to all of the services running on all of humanity's computers. The collective endowment of the web is its content, culture, and its application runtime. Both of these endowments are growing exponentially in both size and capability, similar to the growth of the universe, and represent a [beginning of infinity](https://www.amazon.com/Beginning-Infinity-Explanations-Transform-World/dp/0143121359).
+For the web, this super-network was the Internet. For the metaverse, this super-network is both the web and the Internet.
+
+The collective endowment of the Internet was accessibility to all of the services running on all of humanity's computers. The collective endowment of the web is its content, culture, and the browser.
+
+Both of these endowments are growing exponentially in both size and capability, similar to the growth of the universe, and represent a [beginning of infinity](https://www.amazon.com/Beginning-Infinity-Explanations-Transform-World/dp/0143121359).
 
 ### The web's point of abstraction
 
-Part of the reason the web succeeded is because it created utility at the right level of abstraction given its point in history. At its birth, it was a way to create, link, and view hypermedia multimedia documents. It was:
+Part of the reason the web succeeded is because it created a medium at the right level of abstraction for its time. At its birth, it was a way to create, link, and view hypermedia multimedia documents. It was:
 
 - Higher level than plain text, such as other Internet networks of the time such as usenet or gopher.
-- Lower level than a full interactive, programmable multimedia creation tool.
+- Lower level than a full interactive, programmable multimedia tool
 
-By focusing on the right level of abstraction, and creating forgiving tools and technologies for newcomers, the web enabled value creation by giving users hyper-leverage, but within tight constraints. The web hit the sweet spot where an average person could join the network and quickly contribute *hyper-leveraged value*.
+By focusing on the right level of abstraction, and creating forgiving tools and technologies for newcomers to create in the medium, the web gave users hyper-leverage, but within tight constraints. The web was a place where an person could join the network and quickly create *hyper-leveraged value*.
 
-What is hyper-leveraged value? A definition is elusive, but the emotional feeling of seeing your first web page join the Internet succinctly captures it. The feeling that your contribution can be leveraged by all of humanity, for all time, in a medium richer than all its predecessors with similar reach, captures the core of what motivated people to join the web. 
+What is hyper-leveraged value? A definition is elusive, but the emotional feeling of seeing your first web page join the Internet succinctly captures it. The feeling that your contribution can be leveraged by all of humanity, for all time, in a medium richer than all its predecessors with similar reach, captures the core of what motivated people to publish to the web. 
 
-If the web was highly abstract, and extremely flexible, it would have been too complex for people to contribute and quickly experience the feeling of creating hyper-leveraged value. Imagine if the Javascript ecosystem today was what existed and was necessary to create content for the web. In that scenario only software developers would have been able to create web sites, and the web would have stalled.
+If the web platform at birth was highly abstract and extremely flexible, it would have been too complex for people to contribute. Imagine if the Javascript ecosystem today was what existed and was necessary to create content for the web. In that scenario only software developers would have been able to create web sites, and the web would have stalled.
 
-Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did. A school teacher publishing their own homepage on Roman History, instantly accessible and valuable to all seeking such knowledge, was a sufficient existence proof that the web had global reach. Such an thing would have been impossible if the web attacked the wrong level of abstraction.
+Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did.
 
-Companies such as Yahoo! and Google which created tools which furthered discovery of this information were downstream from the spark of the web, and were inevitable : the reach of the web was inherent in its enabling of the creation of hyper-leveraged value. It was only a matter of time until that leverage was realized, once a document joined the network.
+The first school teacher who published their own homepage on Roman History, instantly accessible and valuable to all seeking such knowledge, was a sufficient existence proof that the web had global reach. Such an thing would have been impossible if the web attacked the wrong level of abstraction.
 
-It's clear that the art behind the design of the web was threefold:
+Companies such as Yahoo! and Google created discovery tools downstream from the spark of the web -- such tools were unpredictable but inevitable. The reach of the web was inherent at birth. Once a document joined the network, it was only a matter of time before that leverage was realized.
+
+The brilliance behind the design of the web was threefold:
 
 - Leverage the exponentially growing endowment of the super-network, the Internet
 - Introduce critical technologies to enable the network, incentives, and social systems to drive emergent creation + growth (HTTP, HTML, URLs, free browsers + web servers)
@@ -61,16 +67,18 @@ It's clear that the art behind the design of the web was threefold:
 
 ### What this means for the metaverse
 
-If we are to draw on these lessons, a few key things fall out if we're trying to predict what is needed for a metaverse analagous to the Internet and web to emerge.
+If we are to draw on these lessons, we can say a few things about the first metaverse with global reach:
 
 - It must allow contribution at the right level of abstraction
-- It should avoid overloading itself with capabilities strictly unnecessary to unlock that value
 - It should be embedded in a super-network to leverage that network's exponentially growing endowment
 - It should be simple for anyone to join the network and contribute highly-levered value
+- It will not overload itself with capabilities unnecessary to unlock that value
 
 ### What is the right level of abstraction for the metaverse?
 
-Based upon this summary above, the question becomes what level of abstraction is the right one for the metaverse? To answer this you have to answer: what is the concrete form of hyper-leveraged value new network entrants will create? And then, build the system that provides that which is strictly necessary to enable that creation.
+So, what level of abstraction is the right one for the medium of the birth of the metaverse? To know, answer: what is the concrete form of hyper-leveraged value new network entrants will create? 
+
+Then, build the system that provides that which is strictly necessary to enable that creation.
 
 For the web, here are examples of what were *not* part of the hyper-leveraged value of new contributors at the outset, but which the web eventually grew to include:
 
@@ -78,12 +86,13 @@ For the web, here are examples of what were *not* part of the hyper-leveraged va
 - Real time voice and video communication
 - Collaborative content creation
 - New business models and commerce
+- Online community and co-presence
 
-The web focused on hypermedia documents and linking those documents together. This was a medium that had global reach. The fact it could not do these other things at its birth was irrelevant, it was successful anyway. It was at the right level of abstraction, and leveraged the super-network of the Internet.
+The web focused on hypermedia documents and linking those documents together. This was a medium that had global reach. The fact it could not do these other things at its birth was irrelevant, it was successful anyway. It was at the right level of abstraction, and leveraged the super-network of the Internet. Those were the only necessary pre-conditions for its success.
 
-Today, it has evolved to include these other things, but if it had tried to embed all of the above in it at birth it would have been too complex and hence difficult to contribute to and would have stalled out.
+Today, it has evolved to include these other things, but if it had tried to embed all them at birth it would have been too complex, difficult to contribute to, and would have failed.
 
-So, what are analogous things are *not* going to be part of the hyper-leveraged value of the birth of the metaverse? It's hard to say, but here are some conjectures of what the metaverse is likely to *grow into*, not start out as:
+So, what things are *not* going to be part of the hyper-leveraged value one gets from the first metaverse with global reach? It's hard to say, but here are some conjectures of what the metaverse is likely to *grow into*, not start out as:
 
 - Large 3D worlds
 - Collaborative editing, building, sculpting
@@ -92,50 +101,52 @@ So, what are analogous things are *not* going to be part of the hyper-leveraged 
 - A home to a universal identity
 - A place to live out your "second life"
 
-So, can we conjecture what an analogous level of abstraction would be for the metaverse to start out with global reach, and minimize complexity?
+So, can we conjecture the level of abstraction *would* be to get to a medium for global reach?
 
-The core hyper-leveraged value of the metaverse v1 likely is:
+The core hyper-leveraged value of the first global-reach metaverse likely is the ability to:
 
-*The ability to leverage social presence and shared spatial awareness competitive with face-to-face through the Internet.*
+**Create social presence and shared spatial awareness competitive with face-to-face through the Internet.**
 
-Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, networked 3D space on the web enables a purposeful delivery of social presence and shared spatial awareness with any human on earth around any content available on the WWW.
+Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, mixed-media, networked 3D space enables delivery of social presence and shared spatial awareness with any human on earth around any content available on the web at any time.
 
-As such, I speculate it needs:
+As such, it minimally needs:
 
 - Real time, avatar based communication (voice + body language)
 - Spatial arrangement of mixed media from the web
 - 3D environments
 - Addressable places
 
-Additionally, like the web, it must have at its outset:
+Additionally, like the web, it must have:
 
-- Free, easy-to-use tools and technology to join the network and contribute
+- Free, easy-to-use tools to contribute and join the network
 - Neutral, profit-agnostic governance and actors shepherding its development
 
-If these assumptions are true, then those trying to seed the initial metaverse should *avoid* building anything beyond this, since they will not contribute to its reach, and perhaps will undermine its adoption.
+Those trying to seed the initial metaverse should avoid building anything beyond this, since it will add to its reach, and perhaps will undermine its adoption.
 
-Also, as per the argument above, it should be embedded in the super-network of the web to increase its endowment. And it just so happens this super-network provides solid footing for each of the needs above:
+It should also be embedded in the super-network of the web to increase its endowment. 
+
+It just so happens the super-network of the web provides solid footing for each of the needs above:
 
 - Real time, avatar based communication: browser platform (WebRTC/WebGL/WebXR)
 - Spatial arrangement of mixed media from the web: browser platform, web content and standards (glTF, video, etc)
 - 3D environments: browser platform (WebGL/WebXR)
 - Addressable places: URLs
 
-Additionally, the necessary tools for enabling hyper-leveraged value for newcomers fall out as well:
+Additionally, what remains to be built for enabling hyper-leveraged value falls out as well:
 
 - A free, easy to use tool for creating 3D content and avatars
-- Easy to use tools for creating and participating in mixed media spaces
+- An easy to use 'browser' for creating and participating in mixed media spaces
 - Ability to easily join the network and create new, independent addressable places
 
-It might be obvious, but this is exactly what we've been building towards with Hubs + Spoke.
+It might be obvious, but this is exactly what we've been building towards with Hubs + Spoke, leveraging the existing web and browser platform for all three.
 
 ### Still to do
 
-It seems we are fairly close to being able to proving if our medium has global reach. We have:
+It seems we are fairly close to being able to prove if our medium has global reach. We have:
 
 - Embedded ourselves in the WWW and Internet
 - Created free, easy to use tools for creating 3D content
-- Enabled avatar communication in mixed media, globally addressable spaces
+- Enabled free-to-use avatar communication in mixed media, globally addressable spaces
 
 We have deliberately *not*:
 
@@ -146,6 +157,6 @@ We have deliberately *not*:
 
 Though we *fully expect* these to be grown into, they are conjectured to be insufficient for global reach.
 
-The missing piece of the puzzle right now is the ability to easily join the network independently.
+The missing piece of the puzzle right now: the ability to easily join the network independently. The early web would have not worked if not for the creation of free, easy to run web servers. And similarly, the early metaverse is unlikely to work without the creation of free, easy to run 'space servers'.
 
 And that's what this repo is all about.

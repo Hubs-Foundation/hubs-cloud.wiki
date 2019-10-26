@@ -1,4 +1,4 @@
-Lets make the assumption that the 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW (and noting what was missing from those pre-conditions) we can perhaps predict what is needed for an analogous system and network for a virtual world. These prediction can then inform our decisions and actions.
+Lets make the assumption that the 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW (and noting what was missing from those pre-conditions) we can perhaps predict what is needed for an analogous system and network for a virtual world. These predictions can then inform our decisions and actions.
 
 ### What made the web work
 
@@ -9,6 +9,7 @@ The web was the first successful globally distributed, decentralized multimedia 
 - The HTTP protocol which allowed the resolution + retrieval of HTML documents given a URL and an Internet connection
 - The availability of free-to-distribute, easy-to-run web servers
 - The availability of free and capable web browser clients (NCSA Mosaic being the first notable one)
+- A neutral, profit-agnostic governance and power structure
 
 ### What the web did not do
 

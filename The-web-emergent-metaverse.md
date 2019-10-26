@@ -102,7 +102,7 @@ So, can we guess what the ideal medium *would* be to introduce to get to global 
 
 ### The minimal metaverse medium
 
-We are on the cusp of a radical shift in the way society values physical co-presence with others. [Recent research](https://dl.acm.org/citation.cfm?id=3173863) has shown VR devices are, today, competitive with face-to-face interaction in delivering social presence. This capability is unprecedented. The telecommunications revolution connected the world in many ways, but despite tools like messaging and video conferencing, it has completely failed at delivering remote social presence on par with face-to-face.
+We are on the cusp of a radical shift in the way society values physical co-presence with others. [Recent research](https://dl.acm.org/citation.cfm?id=3173863) has shown VR devices are, today, competitive with face-to-face interaction in delivering social presence. This capability is unprecedented. The telecommunications revolution connected the world in many ways, but despite tools like messaging and video conferencing, it has so far completely failed at delivering remote social presence on par with face-to-face. However, with VR and AR, that final frontier is about to be breached.
 
 Social presence and shared spatial awareness without physical proximity would be as transformative a shift in society as the Internet and web. As such, one fair guess is that at it's core, the first metaverse with global reach will grant this hyper-leverage: **those on the network will be able to instantly experience [social presence](https://en.wikipedia.org/wiki/Social_presence_theory#Emergence_and_definition) and shared spatial awareness in a contextual mixed media environment with any other humans on the network.**
 

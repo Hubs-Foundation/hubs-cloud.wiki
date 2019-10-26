@@ -38,22 +38,24 @@ The collective endowment of the Internet was accessibility to all of the service
 
 ### The web's point of abstraction
 
-There are many reasons the web worked, but part of the reason the web succeeded is because it created utility at the right level of abstraction, and evolved from there. At its birth, it was a way to create, link, and view hypermedia multimedia documents. It has evolved, but it's worth noting the level of abstraction it sat at when it started, which we should assume helped lead to its success. It was:
+Part of the reason the web succeeded is because it created utility at the right level of abstraction given its point in history. At its birth, it was a way to create, link, and view hypermedia multimedia documents. It was:
 
 - Higher level than plain text, such as other Internet networks of the time such as usenet or gopher.
 - Lower level than a full interactive, programmable multimedia creation tool.
 
-By choosing the right level of abstraction, and creating forgiving tools and technologies for newcomers, the web enabled value creation by creating leverage within imposed constraints. The web hit the sweet spot where an average person could join the network and quickly contribute highly-leveraged value. The emotional feeling of seeing your first web page join the Internet succinctly captures this feeling of what it means for a person to deliver highly-leveraged value.
+By focusing on the right level of abstraction, and creating forgiving tools and technologies for newcomers, the web enabled value creation by giving users hyper-leverage, but within tight constraints. The web hit the sweet spot where an average person could join the network and quickly contribute *hyper-leveraged value*.
 
-If the web was *too* capable, it would have been too complex for people to contribute to. Imagine if the Javascript ecosystem today was what existed and was necessary to use to create content for the web. In that scenario only software developers would have been able to create web sites, and the web would have stalled.
+What is hyper-leveraged value? A definition is elusive, but the emotional feeling of seeing your first web page join the Internet succinctly captures it. The feeling that your contribution can be leveraged by all of humanity, for all time, in a medium richer than all its predecessors with similar reach, captures the core of what motivated people to join the web.
 
-Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did. The existence proof of a school teacher publishing their own homepage on Roman History, instantly accessible to all, was sufficient evidence that the web had global reach. Such an existence proof would have been impossible if the web attacked the wrong level of abstraction.
+If the web was highly abstract, and extremely flexible, it would have been too complex for people to contribute and quickly experience the feeling of creating hyper-leveraged value. Imagine if the Javascript ecosystem today was what existed and was necessary to create content for the web. In that scenario only software developers would have been able to create web sites, and the web would have stalled.
+
+Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did. A school teacher publishing their own homepage on Roman History, instantly accessible and valuable to all seeking knowledge, was a sufficient existence proof that the web had global reach. Such an thing would have been impossible if the web attacked the wrong level of abstraction.
 
 It's clear that the art behind the design of the web was threefold:
 
 - Leverage the exponentially growing endowment of the super-network, the Internet
-- Introduce critical technologies to enable the network (HTTP, HTML) and incentives + social systems (URLs, forward-linking)
-- Enable content creation and the user interface to that content at the right level of abstraction so newcomers can contribute highly-leveraged value
+- Introduce critical technologies to enable the network, incentives, and social systems to drive emergent creation + growth (HTTP, HTML, URLs, free browsers + web servers)
+- Choose a medium at the right level of abstraction so newcomers can create hyper-leveraged value
 
 ### What this means for the metaverse
 

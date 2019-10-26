@@ -101,7 +101,7 @@ So, what things are *not* going to be part of the hyper-leveraged value one gets
 - A home to a universal identity
 - A place to live out your "second life"
 
-So, can we conjecture the level of abstraction *would* be to get to a medium for global reach?
+So, can we conjecture what the ideal level of abstraction *would* be to introduce a new medium with global reach?
 
 The core hyper-leveraged value of the first global-reach metaverse seems to me to be:
 

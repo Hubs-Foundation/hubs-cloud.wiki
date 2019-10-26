@@ -160,7 +160,7 @@ We have deliberately *not*:
 - Created collaborative editing tools or world building
 - Created embedded or decentralized transaction capabilities
 
-Though we *fully expect* these to emerge, they seem unnecessary for delivering the hyper-leverage that will lead to global reach brought about sudden availability of remote social presence and shared spatial awareness.
+Though we *fully expect* these to emerge, they seem unnecessary for delivering the hyper-leverage that will lead to global reach brought about by the sudden availability of remote social presence and shared spatial awareness.
 
 For Hubs, we still need to give people the ability to join the network independently. And it should be cheap and easy to do. The early web would have not worked if not for the creation of cheap, easy to run web servers. And similarly, the early metaverse is unlikely to work without the creation of cheap, easy to run 'space servers'.
 

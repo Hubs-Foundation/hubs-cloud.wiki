@@ -2,7 +2,7 @@ Lets make the assumption that the 3D 'metaverse' will grow out of a similar set 
 
 ### What made the web work
 
-The web was the first successful globally distributed, decentralized multimedia networked document platform. The key ingredients that caused the emergence of the network was the embedding of several new technologies into the Internet stack:
+The web was the first successful globally distributed, decentralized multimedia networked document platform. The key ingredients that caused the emergence of the network was the embedding of several new technologies atop the Internet stack:
 
 - The specification for uniquely identifying and querying resources on the network (URLs)
 - The HTML document format which, crucially, included uni-directional linking

@@ -36,7 +36,7 @@ The document systems that predated the web ignored or missed the Internet and fa
 
 For the web, this super-network was the Internet. For the metaverse, this super-network is both the web and the Internet.
 
-The collective endowment of the Internet was accessibility to all of the services running on all of humanity's computers. The collective endowment of the web is its content, culture, and the browser.
+The collective endowment of the Internet was connectivity to all of the services running on all of humanity's computers. The collective endowment of the web is its content, culture, and the browser.
 
 Both of these endowments are growing exponentially in both size and capability, similar to the growth of the universe, and represent a [beginning of infinity](https://www.amazon.com/Beginning-Infinity-Explanations-Transform-World/dp/0143121359).
 

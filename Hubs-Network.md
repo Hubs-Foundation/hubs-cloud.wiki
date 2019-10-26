@@ -68,3 +68,34 @@ If we are to draw on these lessons, a few key things fall out if we're trying to
 
 ### What is the right level of abstraction for the metaverse?
 
+Based upon this summary above, the question becomes what level of abstraction is the right one for the metaverse? To answer this you have to answer what is the concrete form of hyper-leveraged value new network entrants will create? And then, build the system that provides that which is strictly necessary to provide the functionality, incentives, and social systems to cause the emergence of people joining the network to create the value.
+
+For the web, here are some of the things that were *not* part of the hyper-leveraged value of new contributors at the outset, but which the web eventually grew to support:
+
+- Interactive applications or games
+- Real time voice and video communication
+- Collaborative content creation
+
+At its birth, the web was about document creation and linking between documents. Today, it has grown into these other things, but if it had tried to accomplish all of the above at its birth it almost certainly would have failed given the essential complexity it would have introduced, stalling the network.
+
+So, what things are *not* going to be part of the hyper-leveraged value of the birth of the metaverse? It's hard to say, but here are some conjectures of what the metaverse is likely to *grow into*, not start out as:
+
+- 3D world building
+- Collaborative editing, building, sculpting
+- Rich games and 3D applications
+
+The web focused on hypermedia documents and linking those documents together. This was a sufficient medium for global reach. The fact it could not do these other things at its birth was irrelevant, it was successful anyway. It was at the right level of abstraction: easy to create graphical documents which could be linked and accessible via the Internet.
+
+So, can we conjecture what an analagous level would be for the metaverse to have start out with global reach, but minimize essential complexity to ensure newcomers can join and unlock hyper-leveraged value?. 
+
+I speculate it needs:
+
+- Real time, avatar based communication (voice + body language)
+- Spatial arrangement mixed media
+- 3D virtual environments
+- Addressable places, and links between those places
+
+Additionally, like the web, it must have at its outset:
+
+- Free, easy-to-use tools and technology to join the network and contribute
+- Neutral, profit-agnostic governance and actors shepherding its development

@@ -71,11 +71,11 @@ If the web's history guides us, we can predict some things about the first metav
 - It will be simple for newcomers to join the network and contribute
 - It will not be overloaded with unnecessary capabilities
 
-### What is the right level of abstraction for the metaverse?
+### What is the right abstraction for the metaverse?
 
-So, what level of abstraction is the right one for the medium of the birth of the metaverse? This is another way of asking: what hyper-leverage will new network entrants receive and create? 
+So, what medium is the right one for a metaverse with global reach? This is another way of asking: what hyper-leverage will new network entrants receive and create? 
 
-If you can answer this, build the system that provides that which is strictly necessary to enable that creation, and embed it in an exponentially growing super-network, and you've created the first metaverse with global reach.
+If you can answer this, build the system that provides that which is strictly necessary to enable that hyper-leverage, and embed it in the largest growing super-network, and you've created the first metaverse with global reach.
 
 For the web, here are examples of what were *not* part of the hyper-leverage at the outset, but which the web eventually grew to include:
 

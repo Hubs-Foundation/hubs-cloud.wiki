@@ -42,7 +42,7 @@ Both of these endowments are growing exponentially in both size and capability, 
 
 ### The web's point of abstraction
 
-Part of the reason the web succeeded is because it created a medium at the right level of abstraction for its time. At its birth, it was a way to create, link, and view hypermedia multimedia documents. It was:
+Part of the reason the web succeeded is because it created a medium at the right level of abstraction for its time. At its birth, it was a way to create, view, and link hypermedia documents. It was:
 
 - Higher level than plain text, such as other Internet networks of the time such as usenet or gopher.
 - Lower level than a full interactive, programmable multimedia tool

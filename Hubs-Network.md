@@ -115,7 +115,7 @@ If these assumptions are true, then those trying to seed the initial metaverse s
 Also, as per the argument above, it should be embedded in the super-network of the web to increase its endowment. And it just so happens this super-network provides solid footing for each of the needs above:
 
 - Real time, avatar based communication: browser platform (WebRTC/WebGL/WebXR)
-- Spatial arrangement of mixed media from the web: browser platform, web content and standards
+- Spatial arrangement of mixed media from the web: browser platform, web content and standards (glTF, video, etc)
 - 3D environments: browser platform (WebGL/WebXR)
 - Addressable places: URLs
 

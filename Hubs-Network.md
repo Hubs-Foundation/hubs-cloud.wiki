@@ -13,7 +13,7 @@ The web was the first successful globally distributed, decentralized multimedia 
 
 ### What the web did not do
 
-The web was successful despite lacking several things that one might think would have been important for it to succeed:
+The web lacked several things that, at the time, one could have imagined were necessary:
 
 - Bi-directional linking, to ensure that those who are linked to can see who cites them
 - Unified identity between sites, to ensure that as you 'surf' the web you maintain a consistent identity

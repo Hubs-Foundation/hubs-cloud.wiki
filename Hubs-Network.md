@@ -44,7 +44,7 @@ Both of these endowments are growing exponentially in both size and capability, 
 
 Part of the reason the web succeeded is because it created a medium at the right level of abstraction for its time. At its birth, it was a way to create, view, and link hypermedia documents. It was:
 
-- Higher level than plain text, such as other Internet content networks of the time like usenet or gopher
+- Higher level than the plain text Internet content networks of the time like usenet or gopher
 - Lower level than a full interactive, programmable multimedia tool, like Hypercard
 
 By focusing on the right level of abstraction, and creating forgiving tools and technologies for newcomers to create in the medium, the web gave users hyper-leverage, but within tight constraints. The web was a place where an person could join the network and quickly create *hyper-leveraged value*.

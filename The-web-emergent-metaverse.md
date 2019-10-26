@@ -73,7 +73,7 @@ If the web's history guides us, we can predict some things about the first metav
 
 ### What is the right abstraction for the metaverse?
 
-So, what medium is the right one for a metaverse with global reach? This is another way of asking: what hyper-leverage will new network entrants receive and create? 
+So, what medium is the right one to create a metaverse with global reach? This is another way of asking: what new hyper-leverage can network entrants viably receive and create? 
 
 If you can answer this, build the system that provides that which is strictly necessary to enable that hyper-leverage, and embed it in the largest growing super-network, and you've created the first metaverse with global reach.
 

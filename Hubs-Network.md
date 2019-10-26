@@ -24,9 +24,9 @@ Three decades later, only programmable documents has become part of the web itse
 
 ### What this tells us about the metaverse
 
-The web was a small set of protocols and software intended to cause emergent behavior when embedded into the Internet.
+The web was a small set of protocols and software intended to cause emergent behavior when layered onto the Internet.
 
-Similarly, the metaverse will emerge from **a small set of protocols and software are designed toward emergent behavior when embedded in the web and Internet.** 
+Similarly, the metaverse will emerge from **a small set of protocols and software intended to cause emergent behavior when layered onto the web and Internet.** 
 
 Building a metaverse system today within something other than the web is similar to trying to build such a system within something other than the Internet. *Everyone is building metaverses on the _communications_ network of the Internet, but few are building them on the _content_ network of the web.* The metaverse will leverage *both* prior global, decentralized networks: the Internet *and* the web.
 

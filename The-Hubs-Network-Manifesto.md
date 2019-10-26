@@ -72,7 +72,7 @@ If we are to draw on these lessons, we can say a few things about the first meta
 - It must introduce a medium at the right level of abstraction
 - It should be embedded in a super-network to leverage that network's exponentially growing endowment
 - It should be simple for anyone to join the network and contribute highly-levered value
-- It will not overload itself with capabilities unnecessary to unlock that value
+- It should not be overloaded with capabilities unnecessary to unlock that value
 
 ### What is the right level of abstraction for the metaverse?
 

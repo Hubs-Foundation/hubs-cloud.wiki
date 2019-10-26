@@ -62,8 +62,8 @@ Companies such as Yahoo! and Google created discovery tools downstream from the 
 The brilliance behind the design of the web was threefold:
 
 - Leverage the exponentially growing endowment of the super-network, the Internet
-- Introduce critical technologies to enable the network, incentives, and social systems to drive emergent creation + growth (HTTP, HTML, URLs, free browsers + web servers)
-- Design a medium at the right level of abstraction, forgiving to newcomers
+- Introduce crucial technologies to enable the network, incentives, and social systems to drive emergent creation + growth (HTTP, HTML, URLs, free browsers + web servers)
+- Design a medium at the right level of abstraction, forgiving to newcomers, and give away what is needed to contribute and join the network
 
 ### What this means for the metaverse
 

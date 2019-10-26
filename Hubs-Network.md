@@ -20,7 +20,7 @@ The web lacked several things that, at the time, one could have imagined were ne
 - Transactions and commerce
 - Dynamic, programmable documents
 
-Three decades later, only programmable documents has become part of the web itself. The to whatever degree these others exist today they were not necessary for the initial takeoff of the web.
+Three decades later, only programmable documents has become part of the web itself. To whatever degree these others exist today they were not necessary for the initial takeoff of the web.
 
 ### What this tells us about the metaverse
 

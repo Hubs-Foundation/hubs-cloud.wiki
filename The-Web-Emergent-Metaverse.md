@@ -106,7 +106,7 @@ We are on the cusp of a radical shift in the way society values physical co-pres
 
 Social presence and shared spatial awareness without physical proximity would be as transformative a shift in society as the Internet and web. As such, one fair guess is that at its core, the first metaverse with global reach will grant this hyper-leverage: **those on the network will be able to instantly experience [social presence](https://en.wikipedia.org/wiki/Social_presence_theory#Emergence_and_definition) and shared spatial awareness in a contextual mixed media environment with any other humans on the network.**
 
-Publishing a page on the web allowed your document to be leveraged by being connected to a web of documents accessible around the world. Similarly, publishing an addressable, mixed-media, networked 3D space will enable social presence and shared spatial awareness with any human on earth around any conceivable content or context at any time.
+Publishing a page on the web allowed your document to be leveraged by being connected to a web of documents accessible around the world. Similarly, publishing an addressable, mixed-media, networked 3D space will enable social presence and shared spatial awareness with any human on Earth around any conceivable content or context at any time.
 
 It's this hyper-leverage that could yield something of global reach.
 

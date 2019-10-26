@@ -122,7 +122,7 @@ Additionally, like the web, it must have:
 - Free, accessible, easy-to-use tools and software
 - Neutral, profit-agnostic governance and actors
 
-Those trying to seed the metaverse should not build abstractions beyond this, since it will not add to its reach, and will undermine its adoption since it will be more complex than others that don't abstract further.
+Those trying to seed the metaverse should not build abstractions higher than this, since it will not add to reach, and will undermine adoption since it will be more complex than others that avoid abstracting further.
 
 It should also be embedded in the super-network of the web, not just the Internet, to maximize its endowment. 
 

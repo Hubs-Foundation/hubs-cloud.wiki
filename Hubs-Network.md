@@ -20,7 +20,7 @@ The web was successful despite lacking several things that one might think would
 - Transactions and commerce, to enable the 'buy-in' of commercial enterprises
 - Dynamic, programmable documents
 
-Three decades later, only programmable documents has become part of the web itself. The remainder to whatever degree they exist have not been necessary for the success of the web as a platform.
+Three decades later, only programmable documents has become part of the web itself. The remainder to whatever degree they exist today have not been necessary for the success of the web as a platform.
 
 ### What this tells us about the metaverse
 

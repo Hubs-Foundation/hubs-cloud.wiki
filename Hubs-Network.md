@@ -63,7 +63,7 @@ The brilliance behind the design of the web was threefold:
 
 - Leverage the exponentially growing endowment of the super-network, the Internet
 - Introduce crucial technologies to enable the network, incentives, and social systems to drive emergent creation + growth (HTTP, HTML, URLs, free browsers + web servers)
-- Design a medium at the right level of abstraction, forgiving to newcomers while still being richer than prior media with similar reach
+- Design a medium at the right level of abstraction, forgiving to newcomers while still being much richer than prior media with similar reach
 
 ### What this means for the metaverse
 

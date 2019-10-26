@@ -67,7 +67,7 @@ The brilliance behind the design of the web was threefold:
 If the web's history guides us, we can predict some things about the first metaverse with global reach:
 
 - It will be embedded in a super-network and leverage that network's exponentially growing endowment
-- It will introduce a medium with optimal abstractions, forgiving to newcomers
+- It will introduce a medium with optimal abstractions, forgiving to newcomers but richer than prior media with similar reach
 - It will be simple for newcomers to join the network and contribute
 - It will not be overloaded with unnecessary capabilities
 

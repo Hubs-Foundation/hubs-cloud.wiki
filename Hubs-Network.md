@@ -28,7 +28,7 @@ The web was a small set of protocols and software intended to cause emergent beh
 
 Similarly, the metaverse will emerge from **a small set of protocols and software intended to cause emergent behavior when layered onto the web and Internet.** 
 
-Building a metaverse system today off of the web is similar to trying to build such a system off of the Internet. *Everyone is building metaverses on the _communications_ network of the Internet, yet few are building them on the _content_ network of the web.* It seems obvious the metaverse with the most reach will leverage *both* prior global, decentralized networks: the Internet *and* the web.
+Building a metaverse system today off of the web is similar to trying to build such a system off of the Internet. *Everyone is building metaverses on the _communications_ network of the Internet, yet few are building them on the _content_ network of the web.* It seems obvious the metaverse with the most reach will sit atop *both* prior global, decentralized networks: the Internet *and* the web.
 
 The document systems that predated the web ignored or missed the Internet and failed. The metaverse systems that ignore the web will fail for similar reasons. The reason can be stated summarily:
 

@@ -24,13 +24,15 @@ Three decades later, only programmable documents has become part of the web itse
 
 ### What this tells us about the metaverse
 
-The web was a small set of technologies (protocols and software) that, when infused with the Internet stack, unleashed a global scale network that changed the world.
+The web was a small set of technologies (protocols and software) that, when infused with the Internet, unleashed a global scale network that changed the world.
 
-Similarly, the metaverse is likely to emerge when a *small set of technologies are infused with the web and Internet.* It is for this reason that history is likely to 'rhyme' -- the arc of the metaverse will be leverage the existence of *both* the web and the Internet, the only two recent examples of analogous, globally distributed networks.
+Similarly, the metaverse is likely to emerge when a **small set of technologies are infused with the web and Internet.** History is likely to 'rhyme' -- the metaverse will be leverage the existence of *both* prior global, decentralized networks: the web and the Internet.
 
-I would argue that trying to build a metaverse system today within something other than the web, would be as short-sighted as trying to build such a system within something other than the Internet. *Nobody is building metaverses on communications networks other than the Internet, but everyone is building them off of the content network of the web.*
+I would argue that trying to build a metaverse system today within something other than the web, would be as short-sighted as trying to build such a system within something other than the Internet. *Nobody is building metaverses on _communications_ networks other than the Internet, but everyone is building them off of the _content_ network of the web.*
 
-The document systems that pre-dated the web that ignored the Internet failed, and as such the 3D world systems that ignore the web will similarly fail for the same reasons those predecessors did: the collective endowment of the super-network (for the web, the Internet, and for the 3D metaverse, the web) will always vastly exceed, through network effects, anything that is built without it.
+The document systems that pre-dated the web that ignored or missed the Internet **failed**, and as such the 3D world systems that ignore the web will similarly fail for the same reasons those predecessors did. The reason can be stated summarily:
+
+*The collective endowment of a super-network (for the web, the Internet, and for the 3D metaverse, the web) will always vastly exceed, through network effects and growth, anything that can be created without it.*
 
 ### The web's point of abstraction
 

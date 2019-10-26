@@ -103,9 +103,9 @@ So, what things are *not* going to be part of the hyper-leveraged value one gets
 
 So, can we conjecture the level of abstraction *would* be to get to a medium for global reach?
 
-The core hyper-leveraged value of the first global-reach metaverse likely is the ability to:
+The core hyper-leveraged value of the first global-reach metaverse seems to me to be the ability to:
 
-**Create social presence and shared spatial awareness competitive with face-to-face through the Internet.**
+**Create social presence and shared spatial awareness through the Internet which meets or exceeds face-to-face.**
 
 Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, mixed-media, networked 3D space enables delivery of social presence and shared spatial awareness with any human on earth around any content available on the web at any time.
 

@@ -49,7 +49,7 @@ What is hyper-leveraged value? A definition is elusive, but the emotional feelin
 
 If the web was highly abstract, and extremely flexible, it would have been too complex for people to contribute and quickly experience the feeling of creating hyper-leveraged value. Imagine if the Javascript ecosystem today was what existed and was necessary to create content for the web. In that scenario only software developers would have been able to create web sites, and the web would have stalled.
 
-Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did. A school teacher publishing their own homepage on Roman History, instantly accessible and valuable to all seeking knowledge, was a sufficient existence proof that the web had global reach. Such an thing would have been impossible if the web attacked the wrong level of abstraction.
+Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did. A school teacher publishing their own homepage on Roman History, instantly accessible and valuable to all seeking such knowledge, was a sufficient existence proof that the web had global reach. Such an thing would have been impossible if the web attacked the wrong level of abstraction.
 
 It's clear that the art behind the design of the web was threefold:
 

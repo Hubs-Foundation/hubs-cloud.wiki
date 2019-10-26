@@ -24,11 +24,11 @@ Three decades later, only programmable documents has become part of the web itse
 
 ### What this tells us about the metaverse
 
-The web was a small set of technologies (protocols and software) that, when infused with the Internet, unleashed a global scale network that changed the world.
+The web was a small set of protocols and software that were designed to cause emergent behavior when embedded into the Internet.
 
-Similarly, the metaverse is likely to emerge when a **small set of technologies are infused with the web and Internet.** History is likely to 'rhyme' -- the metaverse will be leverage the existence of *both* prior global, decentralized networks: the web and the Internet.
+Similarly, the metaverse is likely to emerge when a **small set of protocols and software are infused with the web and Internet.** 
 
-I would argue that trying to build a metaverse system today within something other than the web, would be as short-sighted as trying to build such a system within something other than the Internet. *Nobody is building metaverses on _communications_ networks other than the Internet, but everyone is building them off of the _content_ network of the web.*
+I would argue that trying to build a metaverse system today within something other than the web, would be as short-sighted as trying to build such a system within something other than the Internet. *Nobody is building metaverses on _communications_ networks other than the Internet, but everyone is building them off of the _content_ network of the web.* The metaverse that succeeds will leverage the existence of *both* prior global, decentralized networks: the web *and* the Internet.
 
 The document systems that pre-dated the web that ignored or missed the Internet **failed**, and as such the 3D world systems that ignore the web will similarly fail for the same reasons those predecessors did. The reason can be stated summarily:
 

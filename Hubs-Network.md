@@ -78,7 +78,7 @@ If we are to draw on these lessons, we can say a few things about the first meta
 
 So, what level of abstraction is the right one for the medium of the birth of the metaverse? To know, answer: what is the concrete form of hyper-leveraged value new network entrants will create? 
 
-Then, build the system that provides that which is strictly necessary to enable that creation.
+Then, build the system that provides that which is strictly necessary to enable that creation, and embed it in an exponentially growing super-network.
 
 For the web, here are examples of what were *not* part of the hyper-leveraged value of new contributors at the outset, but which the web eventually grew to include:
 

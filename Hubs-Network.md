@@ -69,7 +69,7 @@ The brilliance behind the design of the web was threefold:
 
 If we are to draw on these lessons, we can say a few things about the first metaverse with global reach:
 
-- It must allow contribution at the right level of abstraction
+- It must introduce a medium at the right level of abstraction
 - It should be embedded in a super-network to leverage that network's exponentially growing endowment
 - It should be simple for anyone to join the network and contribute highly-levered value
 - It will not overload itself with capabilities unnecessary to unlock that value

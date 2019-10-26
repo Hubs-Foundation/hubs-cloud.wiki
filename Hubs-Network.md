@@ -57,7 +57,7 @@ Conversely, if the web was limited to only offering simple plain text, it would 
 
 The first school teacher who published their own homepage on Roman history, instantly accessible and valuable to all seeking such knowledge, was a sufficient existence proof that the web had global reach. Such an thing would have been impossible if the web attacked the wrong level of abstraction.
 
-Companies such as Yahoo! and Google created discovery tools downstream from the spark of the web -- that tools would emerge out of the web was unpredictable but inevitable. The reach of the web was inherent at birth. Once a document joined the network, it was only a matter of time before that leverage was realized.
+Companies such as Yahoo! and Google created discovery tools downstream from the spark of the web. That such tools would emerge out of the web and create billion-dollar companies was unpredictable but inevitable. The reach of the web was inherent at birth. Once a document joined the network, it was only a matter of time before that leverage was realized.
 
 The brilliance behind the design of the web was threefold:
 

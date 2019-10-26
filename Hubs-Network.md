@@ -1,0 +1,32 @@
+Lets make the assumption that the 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW (and noting what was missing from those pre-conditions) we can perhaps predict what is needed for an analogous system and network for a virtual world. These prediction can then inform our decisions and actions.
+
+### What made the web work
+
+The web was the first successful globally distributed, decentralized multimedia networked document platform. The key ingredients that caused the emergence of the network was the embedding of several new technologies into the Internet stack:
+
+- The specification for uniquely identifying and querying resources on the network (URLs)
+- The HTML document format which, crucially, included uni-directional linking
+- The HTTP protocol which allowed the resolution + retrieval of HTML documents given a URL and an Internet connection
+- The availability of free-to-distribute, easy-to-run web servers
+- The availability of free and capable web browser clients (NCSA Mosaic being the first notable one)
+
+### What the web did not do
+
+The web was successful despite lacking several things that one might think would have been important for it to succeed:
+
+- Bi-directional linking, to ensure that those who are linked to can see who cites them
+- Unified identity between sites, to ensure that as you 'surf' the web you maintain a consistent identity
+- Transactions and commerce, to enable the 'buy-in' of commercial enterprises
+- Dynamic, programmable documents
+
+Three decades later, only programmable documents has become part of the web itself. The remainder to whatever degree they exist have not been necessary for the success of the web as a platform.
+
+#### What this tells us about the metaverse
+
+The web was a small set of technologies (specifications and software) that, when infused with the Internet stack, unleashed a global scale network that changed the world.
+
+Similarly, the metaverse is likely to emerge when a *small set of technologies are infused with the web and Internet.* It is for this reason that history is likely to 'rhyme' -- the arc of the metaverse will be leverage the existence of *both* the web and the Internet, the only two recent examples of analogous, globally distributed networks.
+
+I would argue that trying to build a metaverse system today within something other than the web, would be as short-sighted as trying to build such a system within something other than the Internet. *Nobody is building metaverses on communications networks other than the Internet, but everyone is building them off of the content network of the web.*
+
+The document systems that pre-dated the web that ignored the Internet failed, and as such the 3D world systems that ignore the web will similarly fail for the same reasons those predecessors did: the collective endowment of the super-network (for the web, the Internet, and for the 3D metaverse, the web) will always vastly exceed, through network effects, anything that is built without it.

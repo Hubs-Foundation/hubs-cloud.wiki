@@ -155,7 +155,7 @@ We have deliberately *not*:
 - Created collaborative editing tools or world building
 - Created embedded or decentralized transaction capabilities
 
-Though we *fully expect* these to be grown into, they are conjectured to be insufficient for global reach.
+Though we *fully expect* these to be grown into, they are conjectured to be unnecessary for global reach.
 
 The missing piece of the puzzle right now: the ability to easily join the network independently. The early web would have not worked if not for the creation of free, easy to run web servers. And similarly, the early metaverse is unlikely to work without the creation of free, easy to run 'space servers'.
 

@@ -121,7 +121,7 @@ Additionally, like the web, it must have:
 - Free, easy-to-use tools to contribute and join the network
 - Neutral, profit-agnostic governance and actors shepherding its development
 
-Those trying to seed the initial metaverse should avoid building anything beyond this, since it will not add to its reach, and perhaps will undermine its adoption since it will be more complex than competitors.
+Those trying to seed the initial metaverse should avoid building anything beyond this, since it will not add to its reach, and perhaps will undermine its adoption since it will be more complex than those that are limited to these attributes.
 
 It should also be embedded in the super-network of the web to increase its endowment. 
 

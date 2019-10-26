@@ -8,7 +8,7 @@ The web was the first successful globally distributed, decentralized multimedia 
 - The HTML document format which, crucially, included uni-directional linking
 - The HTTP protocol which allowed the resolution + retrieval of HTML documents given a URL and an Internet connection
 - The availability of free-to-distribute, easy-to-run web servers
-- The availability of free and capable web browser clients (NCSA Mosaic being the first notable one)
+- The availability of free and capable web browser clients for displaying graphical multimedia documents
 - A neutral, profit-agnostic governance and power structure
 
 ### What the web did not do

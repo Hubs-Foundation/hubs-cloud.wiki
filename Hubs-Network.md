@@ -68,34 +68,81 @@ If we are to draw on these lessons, a few key things fall out if we're trying to
 
 ### What is the right level of abstraction for the metaverse?
 
-Based upon this summary above, the question becomes what level of abstraction is the right one for the metaverse? To answer this you have to answer what is the concrete form of hyper-leveraged value new network entrants will create? And then, build the system that provides that which is strictly necessary to provide the functionality, incentives, and social systems to cause the emergence of people joining the network to create the value.
+Based upon this summary above, the question becomes what level of abstraction is the right one for the metaverse? To answer this you have to answer: what is the concrete form of hyper-leveraged value new network entrants will create? And then, build the system that provides that which is strictly necessary to enable that creation.
 
-For the web, here are some of the things that were *not* part of the hyper-leveraged value of new contributors at the outset, but which the web eventually grew to support:
+For the web, here are examples of what were *not* part of the hyper-leveraged value of new contributors at the outset, but which the web eventually grew to include:
 
 - Interactive applications or games
 - Real time voice and video communication
 - Collaborative content creation
+- New business models and commerce
 
-At its birth, the web was about document creation and linking between documents. Today, it has grown into these other things, but if it had tried to accomplish all of the above at its birth it almost certainly would have failed given the essential complexity it would have introduced, stalling the network.
+The web focused on hypermedia documents and linking those documents together. This was a medium that had global reach. The fact it could not do these other things at its birth was irrelevant, it was successful anyway. It was at the right level of abstraction, and leveraged the super-network of the Internet.
 
-So, what things are *not* going to be part of the hyper-leveraged value of the birth of the metaverse? It's hard to say, but here are some conjectures of what the metaverse is likely to *grow into*, not start out as:
+Today, it has evolved to include these other things, but if it had tried to embed all of the above in it at birth it would have been too complex and hence difficult to contribute to and would have stalled out.
 
-- 3D world building
+So, what are analogous things are *not* going to be part of the hyper-leveraged value of the birth of the metaverse? It's hard to say, but here are some conjectures of what the metaverse is likely to *grow into*, not start out as:
+
+- Large 3D worlds
 - Collaborative editing, building, sculpting
 - Rich games and 3D applications
+- A global marketplace and economy for virtual goods
+- A home to a universal identity
+- A place to live out your "second life"
 
-The web focused on hypermedia documents and linking those documents together. This was a sufficient medium for global reach. The fact it could not do these other things at its birth was irrelevant, it was successful anyway. It was at the right level of abstraction: easy to create graphical documents which could be linked and accessible via the Internet.
+So, can we conjecture what an analogous level of abstraction would be for the metaverse to start out with global reach, and minimize complexity?
 
-So, can we conjecture what an analagous level would be for the metaverse to have start out with global reach, but minimize essential complexity to ensure newcomers can join and unlock hyper-leveraged value?. 
+The core hyper-leveraged value of the metaverse v1 likely is:
 
-I speculate it needs:
+*The ability to leverage social presence and shared spatial awareness competitive with face-to-face through the Internet.*
+
+Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, networked 3D space on the web enables a purposeful delivery of social presence and shared spatial awareness with any human on earth around any content available on the WWW.
+
+As such, I speculate it needs:
 
 - Real time, avatar based communication (voice + body language)
-- Spatial arrangement mixed media
-- 3D virtual environments
-- Addressable places, and links between those places
+- Spatial arrangement of mixed media from the web
+- 3D environments
+- Addressable places
 
 Additionally, like the web, it must have at its outset:
 
 - Free, easy-to-use tools and technology to join the network and contribute
 - Neutral, profit-agnostic governance and actors shepherding its development
+
+If these assumptions are true, then those trying to seed the initial metaverse should *avoid* building anything beyond this, since they will not contribute to its reach, and perhaps will undermine its adoption.
+
+Also, as per the argument above, it should be embedded in the super-network of the web to increase its endowment. And it just so happens this super-network provides solid footing for each of the needs above:
+
+- Real time, avatar based communication: browser platform (WebRTC/WebGL/WebXR)
+- Spatial arrangement of mixed media from the web: browser platform, web content and standards
+- 3D environments: browser platform (WebGL/WebXR)
+- Addressable places: URLs
+
+Additionally, the necessary tools for enabling hyper-leveraged value for newcomers fall out as well:
+
+- A free, easy to use tool for creating 3D content and avatars
+- Easy to use tools for creating and participating in mixed media spaces
+- Ability to easily join the network and create new, independent addressable places
+
+It might be obvious, but this is exactly what we've been building towards with Hubs + Spoke.
+
+### Still to do
+
+It seems we are fairly close to being able to proving if our medium has global reach. We have:
+
+- Embedded ourselves in the WWW and Internet
+- Created free, easy to use tools for creating 3D content
+- Enabled avatar communication in mixed media, globally addressable spaces
+
+We have deliberately *not*:
+
+- Enabled dynamic scripting and rich applications
+- Created collaborative editing tools or world building
+- Created embedded or decentralized transaction capabilities
+
+Though we *fully expect* these to be grown into, they are conjectured to be insufficient for global reach.
+
+The missing piece of the puzzle right now is the ability to easily join the network independently.
+
+And that's what this repo is all about.

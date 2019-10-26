@@ -51,7 +51,7 @@ By focusing on the right level of abstraction, and creating forgiving tools and 
 
 What is hyper-leveraged value? A definition is elusive, but the emotional feeling of seeing your first web page join the Internet succinctly captures it. The feeling that your contribution can be leveraged by all of humanity, for all time, in a medium richer than all its predecessors with similar reach, captures the core of what motivated people to publish to the web. 
 
-If the web platform at birth was highly abstract and extremely flexible, it would have been too complex for people to contribute. Imagine if the Javascript ecosystem today was what existed and was necessary to create content for the web. Only software developers would have been able to create web sites, and the web would have stalled.
+If the web platform at birth was highly abstract and extremely flexible, it would have been too complex for people to contribute. Imagine if the Javascript ecosystem today was what existed and was necessary to create content for the web. Only software developers would have been able to create web sites, and the web would have failed.
 
 Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did.
 

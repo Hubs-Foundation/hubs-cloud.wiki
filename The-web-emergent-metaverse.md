@@ -1,4 +1,4 @@
-Lets make the assumption that the 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW (and noting what was missing from those pre-conditions) we can perhaps predict what is needed for an analogous system and network for a virtual world. These predictions can then inform our decisions and actions.
+Let's make the assumption that the oft-predicted 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW (and noting what was missing from those pre-conditions) we can perhaps predict what is needed for an analogous system and network for a virtual world. These predictions can then inform our decisions and actions.
 
 ### What made the web work
 
@@ -103,11 +103,13 @@ So, what things are *not* going to be part of the hyper-leveraged value one gets
 
 So, can we conjecture what the ideal level of abstraction *would* be to introduce a new medium with global reach?
 
-The core hyper-leveraged value of the first global-reach metaverse seems to me to be:
+### The minimal metaverse medium
 
-**The ability to instantly create [social presence](https://en.wikipedia.org/wiki/Social_presence_theory#Emergence_and_definition) and shared spatial awareness in a mixed media environment with any other living humans.**
+We are on the cusp of a radical shift in the way society values physical co-presence with others. (Recent research)[https://dl.acm.org/citation.cfm?id=3173863] has shown modern day consumer VR devices are, today, competitive with face-to-face interaction in delivering social presence along a wide variety of dimensions. This capability is unprecedented. The telecommunications revolution of the past decades has connected the world in many ways, but despite widespread adoption of tools like messaging and video conferencing, it has completely failed at enabling remote social presence on par with face-to-face interaction.
 
-Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, mixed-media, networked 3D space enables delivery of social presence and shared spatial awareness with any human on earth around any content available on the web at any time.
+The removal of physical distance a factor towards achieving social presence and shared spatial awareness would be as transformative a shift in society as the Internet and web. As such, one fair guess is that at it's core, the first metaverse with global reach will grant any new entrant to the network the ability to create this hyper-leveraged value: **those on the network will be able to instantly create [social presence](https://en.wikipedia.org/wiki/Social_presence_theory#Emergence_and_definition) and shared spatial awareness in a contextual mixed media environment with any other humans on the network.**
+
+Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, mixed-media, networked 3D space enables social presence and shared spatial awareness with any human on earth around any conceivable content and context at any time. Its this hyper-leveraged value that could result in global reach.
 
 As such, it minimally needs:
 
@@ -138,11 +140,13 @@ Additionally, what remains to be built for enabling hyper-leveraged value falls 
 - An easy to use 'browser' for creating and participating in mixed media spaces
 - Ability to easily join the network and create new, independent addressable places
 
-It might be obvious, but this is exactly what we've been building towards with Hubs + Spoke, leveraging the existing web and browser platform for all three.
+It might be obvious, but this is exactly what we've been building towards with [Hubs](https://hubs.mozilla.com) + [Spoke](https://hubs.mozilla.com/spoke), leveraging the existing web and browser platform for all three.
+
+It remains to be seen if the platform we are building has the global reach necessary to emulate the growth of the web, but the thesis outlined here seems like a good one for any project looking to do such a thing to consider.
 
 ### Still to do
 
-It seems we are fairly close to being able to prove if our medium has global reach. We have:
+For Hubs and Spoke, it seems we are close to being able to see if these assumptions, combined with out execution, will lead to a medium that has global reach. We have:
 
 - Embedded ourselves in the WWW and Internet
 - Created free, easy to use tools for creating 3D content

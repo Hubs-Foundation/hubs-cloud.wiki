@@ -5,7 +5,7 @@ Lets make the assumption that the 3D 'metaverse' will grow out of a similar set 
 The web was the first successful globally distributed, decentralized multimedia networked document platform. The key ingredients that caused the emergence of the network was the introduction of several new technologies atop the Internet stack:
 
 - Uniquely identifying and querying resources on the network (URLs)
-- HTML which, crucially, included uni-directional linking
+- HTML which, crucially, was limited to uni-directional linking
 - HTTP which allowed the resolution + retrieval of HTML documents given a URL and an Internet connection
 - Free-to-distribute, easy-to-run web servers
 - Free web browser clients for displaying graphical multimedia documents

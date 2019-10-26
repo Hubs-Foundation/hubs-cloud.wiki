@@ -24,7 +24,7 @@ Three decades later, only programmable documents has become part of the web itse
 
 ### What this tells us about the metaverse
 
-The web was a small set of technologies (specifications and software) that, when infused with the Internet stack, unleashed a global scale network that changed the world.
+The web was a small set of technologies (protocols and software) that, when infused with the Internet stack, unleashed a global scale network that changed the world.
 
 Similarly, the metaverse is likely to emerge when a *small set of technologies are infused with the web and Internet.* It is for this reason that history is likely to 'rhyme' -- the arc of the metaverse will be leverage the existence of *both* the web and the Internet, the only two recent examples of analogous, globally distributed networks.
 

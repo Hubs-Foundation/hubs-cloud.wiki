@@ -108,7 +108,7 @@ Social presence and shared spatial awareness without physical proximity would be
 
 Publishing a page on the web allowed your document to be leveraged by being connected to a web of documents accessible around the world. Similarly, publishing an addressable, mixed-media, networked 3D space will enable social presence and shared spatial awareness with any human on earth around any conceivable content or context at any time.
 
-Its this hyper-leverage that could yield something of global reach.
+It's this hyper-leverage that could yield something of global reach.
 
 As such, it minimally needs:
 

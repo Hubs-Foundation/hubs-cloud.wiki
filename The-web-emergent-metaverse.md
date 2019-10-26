@@ -160,7 +160,7 @@ We have deliberately *not*:
 - Created collaborative editing tools or world building
 - Created embedded or decentralized transaction capabilities
 
-Though we *fully expect* these to emerge, they seem unnecessary for delivering hyper-leverage for global reach.
+Though we *fully expect* these to emerge, they seem unnecessary for delivering the hyper-leverage that will lead to global reach brought about sudden availability of remote social presence and shared spatial awareness.
 
 We still need the ability to easily join the network independently. The early web would have not worked if not for the creation of free, easy to run web servers. And similarly, the early metaverse is unlikely to work without the creation of free, easy to run 'space servers'.
 

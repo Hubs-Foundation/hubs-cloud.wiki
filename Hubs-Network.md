@@ -21,7 +21,7 @@ The web was successful despite lacking several things that one might think would
 
 Three decades later, only programmable documents has become part of the web itself. The remainder to whatever degree they exist have not been necessary for the success of the web as a platform.
 
-#### What this tells us about the metaverse
+### What this tells us about the metaverse
 
 The web was a small set of technologies (specifications and software) that, when infused with the Internet stack, unleashed a global scale network that changed the world.
 
@@ -30,3 +30,22 @@ Similarly, the metaverse is likely to emerge when a *small set of technologies a
 I would argue that trying to build a metaverse system today within something other than the web, would be as short-sighted as trying to build such a system within something other than the Internet. *Nobody is building metaverses on communications networks other than the Internet, but everyone is building them off of the content network of the web.*
 
 The document systems that pre-dated the web that ignored the Internet failed, and as such the 3D world systems that ignore the web will similarly fail for the same reasons those predecessors did: the collective endowment of the super-network (for the web, the Internet, and for the 3D metaverse, the web) will always vastly exceed, through network effects, anything that is built without it.
+
+### The web's point of abstraction
+
+There are many reasons the web worked, but part of the reason the web succeeded is because it created utility at the right level of abstraction. At its birth, it was a way to create, link, and view hypermedia multimedia documents. It has evolved, but it's worth noting the level of abstraction it sat at, which we should assume helped lead to its success. It was:
+
+- Higher level than plain text, such as other Internet networks of the time such as usenet or gopher.
+- Lower level than a full interactive, programmable multimedia creation tool.
+
+By choosing the right level of abstraction, and creating forgiving tools and technologies for novices, the web enabled value creation by imposing constraints. The web hit the sweet spot where an average person could join the network and quickly contribute value.
+
+If the web was *too* capable, it would have been too complex for people to contribute to. Imagine if the Javascript ecosystem today was what existed and was necessary to use to create content for the web. In that scenario only software developers would have been able to create web sites.
+
+Conversely, if the web was limited to only offering simple plain text, it would have never had the reach it did. The existence proof of a school teacher publishing their own homepage on Roman history was sufficient evidence that the web had global reach, and such an existence would have been impossible if the web attacked the wrong level of abstraction.
+
+It's clear that the art behind the design of the web was threefold:
+
+- Leverage the growing endowment of the super-network, the Internet
+- Introduce critical technologies to enable the network (HTTP, HTML) + social systems (URLs, forward-linking)
+- Enable content creation and the user interface at the right level of abstraction so novices can contribute real value

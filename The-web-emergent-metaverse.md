@@ -1,6 +1,6 @@
 This article is about how we have made decisions around how we've built [Hubs](https://hubs.mozilla.com) and [Spoke](http://hubs.mozilla.com/spoke).
 
-Overall, we make the assumption that the oft-predicted 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW, and noting what was missing from those pre-conditions, we may be able to predict what a successful global scale 3D metaverse will look like. These predictions can then inform our decisions and actions.
+Overall, we make the assumption that the oft-predicted 3D 'metaverse' will grow out of a similar set of pre-conditions as the World Wide Web. By noting the pre-conditions that led to the success of the WWW, and noting what was missing from those pre-conditions, we may be able to predict what a successful global scale 3D metaverse will look like.
 
 ### What made the web work
 
@@ -28,9 +28,9 @@ Three decades later, only programmable documents has become part of the web. Cle
 
 The web was a small set of protocols and software that led to explosive emergent behavior when layered onto the Internet.
 
-Similarly, the metaverse will be **a small set of protocols and software the lead to explosive behavior when layered onto the web and Internet.** 
+Similarly, we argue the metaverse will be **a small set of protocols and software the lead to explosive emergent behavior when layered onto the web and Internet.** 
 
-Nobody today would consider building a metaverse that is not part of the Internet. However, many metaverse projects are being built that are not part of the web. Why is this? Should we assume the metaverse that first emerges with global reach will be part of the web, or not?
+Nobody today would consider building a metaverse that is not part of the Internet. However, many metaverse projects are being built that are not part of the web. Why is this? Is it fair to assume the metaverse that first emerges with global reach will be part of the web, or not?
 
 The document systems that predated the web which didn't leverage the Internet all failed. We conjecture that metaverse systems not built on top of the web will fail as well. The reason:
 
@@ -46,31 +46,29 @@ Both networks are growing exponentially, similar to the growth of the universe, 
 
 The web created a new medium at the right level of abstraction for its time. It was a way to create, view, and link hypermedia documents. It was higher level than the plain text Internet content networks of the time, but lower level than a full interactive, programmable multimedia platform.
 
-The web gave users hyper-leverage, but within tight constraints. A person could join the network and quickly create value due to its choice of abstraction, the page.
-
-The emotional feeling of seeing your first web page join the Internet stems from the hyper-leverage of the web. Contributions to the web could be leveraged by all of humanity in a medium richer than all its predecessors with similar reach.
+The web gave users hyper-leverage, but within tight constraints. A person could join the network and quickly create value due to its choice of abstraction, the HTML page.
 
 If the web at birth was too abstract, and closer to the web of today, it would have been too complex to grow. Imagine if using the Javascript ecosystem of today was necessary to create content for the web. Only software developers would have been able to create web sites, and the web would have failed.
 
 Conversely, if the web was limited to plain text files, it would have never had the reach it did.
 
-A school teacher publishing a web site about Roman history, instantly accessible and valuable to all seeking such knowledge, was one of a billion existence proofs that the web had global reach. If the web chose the wrong abstraction, or had gatekeepers, this would have not been possible.
+With the web, a school teacher could independently publish a web site about Roman history, instantly accessible and valuable to all seeking such knowledge. If the web chose the wrong abstraction, or had gatekeepers, this would have not been possible.
 
 Companies such as Yahoo! and Google created discovery tools connected to the spark of the web. That such tools would emerge and create billion-dollar companies was unpredictable but inevitable. The reach of the web was inherent at its birth. Once a page joined the network, it was only a matter of time before it was fully leveraged.
 
 The brilliance behind the design of the web was threefold:
 
-- Leverage the exponentially growing endowment of the super-network, the Internet
-- Introduce crucial technologies to create incentives, social systems, and enable growth (HTTP, HTML, URLs, free browsers + web servers)
-- Create a medium with abstractions forgiving to newcomers while being vastly richer than other media with similar reach
+- Leverage the exponentially growing endowment of the super-network, the Internet,
+- By creating minimal protocols and software on top of it,
+- In order to create a hyper-leveraged medium forgiving to newcomers but vastly richer than its predecessors
 
 ### What this means for the metaverse
 
 If the web's history guides us, we can predict some things about the first metaverse with global reach:
 
-- It will introduce a medium with optimal abstractions for its time
 - It will be embedded in a super-network and leverage that network's exponentially growing endowment
-- It will be simple for anyone to join the network and contribute
+- It will introduce a medium with optimal abstractions, forgiving to newcomers
+- It will be simple for newcomers to join the network and contribute
 - It will not be overloaded with unnecessary capabilities
 
 ### What is the right level of abstraction for the metaverse?

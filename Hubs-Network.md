@@ -123,7 +123,7 @@ Additionally, like the web, it must have:
 
 Those trying to seed the initial metaverse should avoid building anything beyond this, since it will not add to its reach, and perhaps will undermine its adoption since it will be more complex than those that are limited to these attributes.
 
-It should also be embedded in the super-network of the web to increase its endowment. 
+It should also be embedded in the super-network of the web, not just the Internet, to maximize its endowment. 
 
 It just so happens the super-network of the web provides solid footing for each of the needs above:
 

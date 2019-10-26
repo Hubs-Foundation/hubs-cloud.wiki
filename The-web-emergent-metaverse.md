@@ -87,7 +87,7 @@ For the web, here are examples of what were *not* part of the hyper-leverage at 
 
 The web was simple: globally addressable hypermedia documents with links. This was a medium that had global reach. The fact it could not do these other things at its birth did not prevent its success. It had the right medium and abstraction, and leveraged the super-network of the Internet. Those were the only necessary pre-conditions for its success.
 
-It has evolved to enable these things, but if it had tried to embed all of them to start it would have been too complex, difficult to contribute to, and would have failed.
+It has evolved to enable more forms of hyper-leverage, but if it had tried to embed all of them to start it would have been too complex, difficult to contribute to, and would have failed.
 
 So, what things seem unnecessary for a metaverse to have global reach? It's hard to say, but here are some potential examples of what the metaverse is likely to *grow into*, not start out as:
 

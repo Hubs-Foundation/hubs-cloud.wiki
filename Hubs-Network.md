@@ -138,6 +138,7 @@ It seems we are fairly close to being able to proving if our medium has global r
 We have deliberately *not*:
 
 - Enabled dynamic scripting and rich applications
+- Enabled large, continuous open world 'land' (somewhat analogous to bi-directional linking)
 - Created collaborative editing tools or world building
 - Created embedded or decentralized transaction capabilities
 

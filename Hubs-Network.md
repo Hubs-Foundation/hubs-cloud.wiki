@@ -34,7 +34,7 @@ The document systems that pre-dated the web that ignored or missed the Internet 
 
 *The collective endowment of a super-network (for the web, the Internet, and for the 3D metaverse, the web) will always vastly exceed, through network effects and growth, anything that can be created without it.*
 
-The collective endowment of the Internet was accessibility to all of the services running on all of humanity's computers. The collective endowment of the web is its content, culture, and its application runtime. Both of these endowments are growing exponentially in both size and capability, similar to the growth of the universe, and (to steal a term from David Deutch) represent a beginning of infinity.
+The collective endowment of the Internet was accessibility to all of the services running on all of humanity's computers. The collective endowment of the web is its content, culture, and its application runtime. Both of these endowments are growing exponentially in both size and capability, similar to the growth of the universe, and represent a [beginning of infinity](https://www.amazon.com/Beginning-Infinity-Explanations-Transform-World/dp/0143121359).
 
 ### The web's point of abstraction
 

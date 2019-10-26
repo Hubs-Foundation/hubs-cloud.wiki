@@ -119,7 +119,7 @@ As such, it minimally needs:
 
 Additionally, like the web, it must have:
 
-- Free, accessible, easy-to-use tools
+- Free, accessible, easy-to-use tools and software
 - Neutral, profit-agnostic governance and actors
 
 Those trying to seed the metaverse should not build abstractions beyond this, since it will not add to its reach, and will undermine its adoption since it will be more complex than others that don't abstract further.

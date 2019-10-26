@@ -105,7 +105,7 @@ So, can we conjecture the level of abstraction *would* be to get to a medium for
 
 The core hyper-leveraged value of the first global-reach metaverse seems to me to be:
 
-**The ability to create on-demand social presence and shared spatial awareness through the Internet which meets or exceeds face-to-face.**
+**The ability to instantly create social presence and shared spatial awareness in a mixed media environment with any other humans on Earth.**
 
 Publishing your homepage on the web allowed your document to be leveraged by both being connected to a web of documents and being available around the world. Similarly, publishing an addressable, mixed-media, networked 3D space enables delivery of social presence and shared spatial awareness with any human on earth around any content available on the web at any time.
 

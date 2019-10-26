@@ -158,7 +158,7 @@ We have deliberately *not*:
 - Enabled dynamic scripting and rich applications
 - Enabled large, continuous open world 'land' (somewhat analogous to bi-directional linking)
 - Created collaborative editing tools or world building
-- Created embedded or decentralized transaction capabilities
+- Created embedded or decentralized transactions or ecommerce
 
 Though we *fully expect* these to emerge, they seem unnecessary for delivering the hyper-leverage that will lead to global reach brought about by the sudden availability of remote social presence and shared spatial awareness.
 

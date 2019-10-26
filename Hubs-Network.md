@@ -112,8 +112,8 @@ Publishing your homepage on the web allowed your document to be leveraged by bot
 As such, it minimally needs:
 
 - Real time, avatar based communication (voice + body language)
-- Spatial arrangement of mixed media from the web
-- 3D environments
+- Dynamic mixed media in 3D space
+- Virtual environments
 - Addressable places
 
 Additionally, like the web, it must have:
@@ -128,8 +128,8 @@ It should also be embedded in the super-network of the web to increase its endow
 It just so happens the super-network of the web provides solid footing for each of the needs above:
 
 - Real time, avatar based communication: browser platform (WebRTC/WebGL/WebXR)
-- Spatial arrangement of mixed media from the web: browser platform, web content and standards (glTF, video, etc)
-- 3D environments: browser platform (WebGL/WebXR)
+- Dynamic mixed media in 3D space: browser platform, web content and standards (glTF, video, etc)
+- Virtual environments: browser platform (WebGL/WebXR)
 - Addressable places: URLs
 
 Additionally, what remains to be built for enabling hyper-leveraged value falls out as well:

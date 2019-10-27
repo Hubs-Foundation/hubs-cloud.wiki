@@ -28,7 +28,7 @@ Three decades later, only programmable documents has become part of the web. Cle
 
 The web was a small set of protocols and software that led to explosive emergent behavior when layered onto the Internet.
 
-Similarly, we argue the metaverse will be **a small set of protocols and software the lead to explosive emergent behavior when layered onto the web and Internet.** 
+Similarly, we argue the metaverse will be **a small set of protocols and software that lead to explosive emergent behavior when layered onto the web and Internet.** 
 
 Nobody today would consider building a metaverse that is not part of the Internet. However, many metaverse projects are being built that are not part of the web. Why is this? Is it fair to assume the metaverse that first emerges with global reach will be part of the web, or not?
 

@@ -55,5 +55,3 @@ hab pkg promote <package identifier> <channel>
 ```
 
 The last command for an unstable release of hubs would be something like: `hab pkg promote mozillareality/hubs/1.0.0/20200220155504 polycosm-unstable` . You can get the full package names from https://bldr.reticulum.io (and cross check with the build channel to determine which commit it is.)
-```
-export HAB_BLDR_URL="https://dev-builder-alb.reticulum.io"

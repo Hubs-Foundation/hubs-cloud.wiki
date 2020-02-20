@@ -37,7 +37,7 @@ Here's the current proposed lifecycle for Hubs Cloud updates:
     - Note the `polycosm` branch is just a convenience for reviewing changes or for 3rd parties who are maintaining forks. This branch is *not* used or needed for releasing updates to Hubs Cloud.
   - Review the release checklist: https://github.com/mozilla/hubs-ops/wiki/Polycosm-release-checklist
   - Merge the PRs once you've completed reviewing the changes + release checklist.
-  - Promote the relevant packages to `polycosm-stable`/`polycosm-stable-a` to release the code.
+  - Promote the relevant packages to `polycosm-stable`/`polycosm-stable-a` to release the code. Note that this 'trigger pull' affects all 3rd party Hubs Cloud servers, so it's important at this point to be *very* confident in the changes. Particularly scenarios where a package would not 'come online' would be catastrophic if promoted here.
 
 Note that promoting `hubs` and `spoke` will be zero-downtime, whereas promoting `reticulum` will incur some brief (~1 minute) downtime. As such, it's advisable to perform stable releases of `reticulum` during off-hours. (This is the reason for the unique channel name, so one day we may be able to offer multiple release channels of `stable` for reticulum that update at different times.)
 

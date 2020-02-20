@@ -39,6 +39,8 @@ Here's the current proposed lifecycle for Hubs Cloud updates:
   - Merge the PRs once you've completed reviewing the changes + release checklist.
   - Promote the relevant packages to `polycosm-stable`/`polycosm-stable-a` to release the code.
 
+Note that promoting `hubs` and `spoke` will be zero-downtime, whereas promoting `reticulum` will incur some brief (~1 minute) downtime. As such, it's advisable to perform stable releases of `reticulum` during off-hours. (This is the reason for the unique channel name, so one day we may be able to offer multiple release channels of `stable` for reticulum that update at different times.)
+
 ### Performing Package Promotions
 
 In the release process above there are steps where you need to promote packages. The easiest way to do this is via the `hab` or `bio` command line tool.

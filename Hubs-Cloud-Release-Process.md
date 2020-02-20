@@ -33,7 +33,7 @@ Here's the current proposed lifecycle for Hubs Cloud updates:
   - Test your changes on an unstable-bound stack
     - You should be able to test the unstable packages you've deployed at our test stack: https://quackstack.net 
 - After things look good on `unstable` channels, perhaps after a few days, then promote to stable.
-  - First, open PRs for the relevant `polycosm` branches in git. You will need to cross-reference the master commit being released. Use this as an opportunity to review the changes in whole that will be deployed.
+  - First, open PRs for the relevant `polycosm` branches in git. You will need to cross-reference the master commit being released. Use this as an opportunity to review the changes in whole that will be deployed. The `polycosm` branches in git are assumed to point to the latest stable release of Hubs Cloud server software.
   - Review the release checklist: https://github.com/mozilla/hubs-ops/wiki/Polycosm-release-checklist
   - Merge the PRs once you've completed reviewing the changes + release checklist.
   - Promote the relevant packages to `polycosm-stable`/`polycosm-stable-a` to release the code.

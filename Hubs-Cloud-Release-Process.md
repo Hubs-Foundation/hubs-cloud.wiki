@@ -15,7 +15,7 @@ For `hubs` and `spoke`, the following channels are used:
 - `polycosm-unstable` - Channel for Hubs Cloud servers deployed during the beta period
 - `polycosm-stable` - Channel Hubs Cloud servers deployed after launch
 
-For `reticulum`:
+For `reticulum` and `janus-gateway`:
 
 - `polycosm-unstable-a` - Channel for Hubs Cloud servers deployed during the beta period
 - `polycosm-stable-a` - Channel Hubs Cloud servers deployed after launch

@@ -43,7 +43,7 @@ Note that promoting `hubs` and `spoke` will be zero-downtime, whereas promoting 
 
 ### Performing Package Promotions
 
-In the release process above there are steps where you need to promote packages. The easiest way to do this is via the `hab` or `bio` command line tool.
+In the release process above there are steps where you need to promote packages. The easiest way to do this is via the `hab` or [`bio`](https://github.com/biome-sh/biome/releases/download/bio-0.88.0/bio) command line tool.
 
 First, you should go to the mozilla 1password and save the "Reticulum Biome Builder Promotion Token" into a file eg `/hab/cache/keys/mozillareality-reticulum.token`.
 

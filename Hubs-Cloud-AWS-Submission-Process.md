@@ -6,7 +6,7 @@ Rough sketch of how to submit a new Hubs Cloud template:
   - Note that because of SSH 2FA being built-in, our AMIs will fail scanning, since the scanner won't be able to connect. This is OK, we have been approved regardless now that our project has gone through extensive review. I guess this means we're one of the few, if any, AMIs that have 2FA on SSH set up out of the box!
 - Publish the new templates to S3 via `publish.sh` in `hubs-ops/cloudformation`
 - Log on to the AWS Seller Console via your `mozilla-aws-marketplace` AWS account: https://aws.amazon.com/marketplace/management/signin
-  - If you don't have access you'll need someone to add an IAM account for your in `mozilla-aws-marketplace` and also grant you access to the seller console. https://docs.aws.amazon.com/marketplace/latest/userguide/detailed-management-portal-permissions.html
+  - If you don't have access you'll need someone to add an IAM account for you in `mozilla-aws-marketplace` and also grant you access to the seller console. https://docs.aws.amazon.com/marketplace/latest/userguide/detailed-management-portal-permissions.html
   - This console has bugs. You may need to do it in a private tab if you get blank pages.
 - Go to "Assets" -> "File Upload"
 - Download the last submitted "Product Load Form" at the bottom. It's an absurdly wide Excel spreadsheet.

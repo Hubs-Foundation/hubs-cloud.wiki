@@ -1,6 +1,7 @@
 Rough sketch of how to create and submit a new Hubs Cloud template/AMI:
 
 - If necessary, build the new AMIs
+  - A new AMI is necessary if anything has changed with the boot scripts, or we want/need to burn in a new base version of a habitat package if it turns out there are remaining bugs with bootstrapping the existing burned in ones.
   - Packer build is in secrets repo `packer/polycosm` - run `packer build image.aws.json` to build AWS AMI. run `build-beta.sh` to build AMI bound to unstable channels.
   - After AMIs are built, the AWS `manifest` file in the repo will be modified to have references to the new AMIs. Check these in, they are needed by the template publication script below.
   - If there are new AMIs they must be scanned + shared with AWS Marketplace via this tool: https://aws.amazon.com/marketplace/management/manage-products/?#/manage-amis.unshared

@@ -1,4 +1,4 @@
-Rough sketch of how to submit a new Hubs Cloud template:
+Rough sketch of how to create and submit a new Hubs Cloud template/AMI:
 
 - If necessary, build the new AMIs
   - Packer build is in secrets repo `packer/polycosm` - run `packer build image.aws.json` to build AWS AMI. run `build-beta.sh` to build AMI bound to unstable channels.

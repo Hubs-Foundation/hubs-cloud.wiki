@@ -1,6 +1,7 @@
 Rough sketch of how to submit a new Hubs Cloud template:
 
 - If necessary, build the new AMIs
+  - Packer build is in secrets repo `packer/polycosm` - run `packer build image.aws.json` to build AWS AMI. run `build-beta.sh` to build AMI bound to unstable channels.
   - If there are new AMIs they must be scanned + shared with AWS Marketplace via this tool: https://aws.amazon.com/marketplace/management/manage-products/?#/manage-amis.unshared
     - At the time of this writing, the packer build script was recently updated to make AMIs non-public. (see commit 63111009037287ff9fec in the secrets repo.) However, a new AMI has not been submitted since this change - it is unlikely that the AMI needs to be public for it to be scanned by amazon, but if so, you'll need to revert the commit and make a public AMI available for scanning. 
   - Note that because of SSH 2FA being built-in, our AMIs will fail scanning, since the scanner won't be able to connect. This is OK, we have been approved regardless now that our project has gone through extensive review. I guess this means we're one of the few, if any, AMIs that have 2FA on SSH set up out of the box!

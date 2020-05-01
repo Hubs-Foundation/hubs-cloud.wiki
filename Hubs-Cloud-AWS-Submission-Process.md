@@ -1,10 +1,12 @@
 Rough sketch of how to submit a new Hubs Cloud template:
 
 - If necessary, build the new AMIs
-  - If there are new AMIs they must be scanned + shared with AWS via this tool: https://aws.amazon.com/marketplace/management/manage-products/?#/manage-amis.unshared
+  - If there are new AMIs they must be scanned + shared with AWS Marketplace via this tool: https://aws.amazon.com/marketplace/management/manage-products/?#/manage-amis.unshared
+    - At the time of this writing, the packer build script was recently updated to make AMIs non-public. (see commit 63111009037287ff9fec in the secrets repo.) However, a new AMI has not been submitted since this change - it is unlikely that the AMI needs to be public for it to be scanned by amazon, but if so, you'll need to revert the commit and make a public AMI available for scanning. 
   - Note that because of 2FA, our AMIs will fail scanning. This is OK, we have been approved regardless now that our project has gone through extensive review.
 - Publish the new templates to S3 via `publish.sh` in `hubs-ops/cloudformation`
 - Log on to the AWS Seller Console via your `mozilla-aws-marketplace` AWS account: https://aws.amazon.com/marketplace/management/signin
+  - If you don't have access you'll need someone to add an IAM account for your in `mozilla-aws-marketplace` and also grant you access to the seller console. https://docs.aws.amazon.com/marketplace/latest/userguide/detailed-management-portal-permissions.html
   - This console has bugs. You may need to do it in a private tab if you get blank pages.
 - Go to "Assets" -> "File Upload"
 - Download the last submitted "Product Load Form" at the bottom. It's an absurdly wide Excel spreadsheet.
